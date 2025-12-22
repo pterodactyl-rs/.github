@@ -1,1 +1,1 @@
-# pterodactyl-rs is now Calagopus, visit https://github.com/calagopus-rs
+# pterodactyl-rs is now Calagopus, visit https://github.com/calagopus
